@@ -274,3 +274,5 @@ Created with ❤️ by the LangAI team
 - 2026-12-23: README refreshed.
 - 2026-12-25: README refreshed.
 - 2026-12-27: README refreshed.
+
+- 2026-12-27: evening docs refresh.
